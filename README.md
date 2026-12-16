@@ -12,15 +12,15 @@ Alumni keep **read access to this public repository as outside collaborators**, 
 
 ## FAQ
 
-### Who is added to the list?
-
-The alumni list is intended for everyone who was previously a member of the [filecoin-project organization](https://github.com/filecoin-project) or an outside collaborator on one of its repositories. The list may not be exhaustive. If we missed you, feel free to [open a pull request in github-mgmt](https://github.com/filecoin-project/github-mgmt/compare) to add yourself to the alumni repository's `collaborators:` → `pull:` list in [github/filecoin-project.yml](https://github.com/filecoin-project/github-mgmt/blob/master/github/filecoin-project.yml).
-
 ### Who is on the alumni list?
 
 The public source is [github/filecoin-project.yml in github-mgmt](https://github.com/filecoin-project/github-mgmt/blob/master/github/filecoin-project.yml). Search the file for `alumni:` under `repositories:`, then look for `collaborators:` and its `pull:` list. Those GitHub usernames are the alumni with read access here.
 
 GitHub's [collaborators and teams settings page](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/managing-teams-and-people-with-access-to-your-repository) is available to repository admins, so the YAML gives everyone a public place to look.
+
+### Who should be added to the list?
+
+The alumni list is intended for everyone who was previously a member of the [filecoin-project organization](https://github.com/filecoin-project) or an outside collaborator on one of its repositories. The list may not be exhaustive. If we missed you, feel free to [open a pull request in github-mgmt](https://github.com/filecoin-project/github-mgmt/compare) to add yourself to the alumni repository's `collaborators:` → `pull:` list in [github/filecoin-project.yml](https://github.com/filecoin-project/github-mgmt/blob/master/github/filecoin-project.yml).
 
 ### Why use outside collaborators on a public repository instead of an organization team or a README list?
 
@@ -28,4 +28,4 @@ The read-access grant records your connection to Filecoin without using a paid s
 
 ## Reference
 
-The alumni list was first established in [github-mgmt#169](https://github.com/filecoin-project/github-mgmt/issues/169).
+- The alumni list was first established in [github-mgmt#169](https://github.com/filecoin-project/github-mgmt/issues/169).
