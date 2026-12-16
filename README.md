@@ -20,7 +20,9 @@ GitHub's [collaborators and teams settings page](https://docs.github.com/en/repo
 
 ### Who should be added to the list?
 
-The alumni list is intended for everyone who was previously a member of the [filecoin-project organization](https://github.com/filecoin-project) or an outside collaborator on one of its repositories. The list may not be exhaustive. If we missed you, feel free to [open a pull request in github-mgmt](https://github.com/filecoin-project/github-mgmt/compare) to add yourself to the alumni repository's `collaborators:` → `pull:` list in [github/filecoin-project.yml](https://github.com/filecoin-project/github-mgmt/blob/master/github/filecoin-project.yml).
+- The alumni list is intended for former members of the [filecoin-project organization](https://github.com/filecoin-project) and former outside collaborators on its repositories.
+- This list focuses on past participation. For current organization membership and repository access, see [github/filecoin-project.yml in github-mgmt](https://github.com/filecoin-project/github-mgmt/blob/master/github/filecoin-project.yml).
+- The list may not be exhaustive. If we missed you, feel free to [open a pull request in github-mgmt](https://github.com/filecoin-project/github-mgmt/compare) to add yourself to the alumni repository's `collaborators:` → `pull:` list in [github/filecoin-project.yml](https://github.com/filecoin-project/github-mgmt/blob/master/github/filecoin-project.yml).
 
 ### Why use outside collaborators on a public repository instead of an organization team or a README list?
 
