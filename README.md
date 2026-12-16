@@ -1,5 +1,19 @@
-# filecoin-project alumni
+<img src="assets/banner.svg" alt="Filecoin Alumni. You helped build this." width="1200">
 
-This repo recognizes people who contributed to [filecoin-project](https://github.com/filecoin-project) and are no longer active in it. It holds no code. Alumni keep read access to this repo as outside collaborators.
+# Thank you for being part of Filecoin.
 
-The current list of alumni is the `pull` collaborators of `alumni` in [github/filecoin-project.yml](https://github.com/filecoin-project/github-mgmt/blob/master/github/filecoin-project.yml) in [github-mgmt](https://github.com/filecoin-project/github-mgmt). The alumni list was first established in [github-mgmt#169](https://github.com/filecoin-project/github-mgmt/issues/169).
+To everyone who has contributed to [filecoin-project](https://github.com/filecoin-project) over the years: thank you. You wrote code and specs, did research, reviewed changes, improved docs, built community, and kept things running. Filecoin carries that work forward, even when your next chapter takes you somewhere else.
+
+## What alumni status means
+
+Alumni keep **read access to this public repository as outside collaborators**, [without using a paid GitHub seat](https://docs.github.com/en/billing/reference/github-license-users). This is a way to recognize your past participation as organization membership and repository access change. It isn't a judgment of your work or what it meant to Filecoin.
+
+**You're welcome back anytime.** Start contributing through the usual issues and pull requests, reach out to a project maintainer, or [open an issue in github-mgmt](https://github.com/filecoin-project/github-mgmt/issues/new) if you need access restored.
+
+## Who is on the alumni list?
+
+The public source is [github/filecoin-project.yml in github-mgmt](https://github.com/filecoin-project/github-mgmt/blob/master/github/filecoin-project.yml). Search the file for `alumni:` under `repositories:`, then look for `collaborators:` and its `pull:` list. Those GitHub usernames are the alumni with read access here. If that list is absent, no alumni read grants have been recorded there yet. Use the repository entry rather than the separate `alumni:` entry under `teams:`.
+
+GitHub's [collaborators and teams settings page](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/managing-teams-and-people-with-access-to-your-repository) is available to repository admins, so the YAML gives everyone a public place to look.
+
+The alumni list was first established in [github-mgmt#169](https://github.com/filecoin-project/github-mgmt/issues/169).
