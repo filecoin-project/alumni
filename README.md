@@ -10,10 +10,18 @@ Alumni keep **read access to this public repository as outside collaborators**, 
 
 **You're welcome back anytime.** Start contributing through the usual issues and pull requests, reach out to a project maintainer, or [open an issue in github-mgmt](https://github.com/filecoin-project/github-mgmt/issues/new) if you need access restored.
 
-## Who is on the alumni list?
+## FAQ
 
-The public source is [github/filecoin-project.yml in github-mgmt](https://github.com/filecoin-project/github-mgmt/blob/master/github/filecoin-project.yml). Search the file for `alumni:` under `repositories:`, then look for `collaborators:` and its `pull:` list. Those GitHub usernames are the alumni with read access here. If that list is absent, no alumni read grants have been recorded there yet. Use the repository entry rather than the separate `alumni:` entry under `teams:`.
+### Who is on the alumni list?
+
+The public source is [github/filecoin-project.yml in github-mgmt](https://github.com/filecoin-project/github-mgmt/blob/master/github/filecoin-project.yml). Search the file for `alumni:` under `repositories:`, then look for `collaborators:` and its `pull:` list. Those GitHub usernames are the alumni with read access here.
 
 GitHub's [collaborators and teams settings page](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/managing-teams-and-people-with-access-to-your-repository) is available to repository admins, so the YAML gives everyone a public place to look.
+
+### Why use outside collaborators on a public repository instead of an organization team or a README list?
+
+The read-access grant records your connection to Filecoin without using a paid seat. An organization team requires organization membership, which uses a seat. Keeping the names in github-mgmt also means the public list and the access grants are managed together, without a separate README list to keep in sync.
+
+## Reference
 
 The alumni list was first established in [github-mgmt#169](https://github.com/filecoin-project/github-mgmt/issues/169).
