@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title description">
+  <title id="title">Filecoin Alumni</title>
+  <desc id="description">You helped build this. A constellation of blue, turquoise, and gold points connected by flowing paths celebrates the people behind Filecoin.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#071C36"/>
+      <stop offset="1" stop-color="#103E63"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#0090FF" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#0090FF" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="canvas"><rect width="1200" height="400" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#canvas)">
+    <rect width="1200" height="400" fill="url(#background)"/>
+    <ellipse cx="960" cy="210" rx="350" ry="320" fill="url(#glow)"/>
+    <g fill="none" stroke="#74BBEF" stroke-opacity=".14">
+      <circle cx="1010" cy="200" r="180"/>
+      <circle cx="1010" cy="200" r="260"/>
+      <circle cx="1010" cy="200" r="340"/>
+    </g>
+    <g fill="none" stroke-linecap="round">
+      <path d="M670 400C700 300 740 320 790 230S870 120 920 158 1000 240 1050 165 1120 65 1200 90" stroke="#0090FF" stroke-width="3"/>
+      <path d="M720 0C750 100 785 90 815 135S850 260 910 275 1000 270 1055 320 1150 360 1200 335" stroke="#6AD8D0" stroke-width="2" stroke-opacity=".65"/>
+      <path d="M770 400C815 345 830 340 875 338S945 355 975 290 995 125 1058 103 1130 140 1200 5" stroke="#9BCBFF" stroke-width="2" stroke-opacity=".5"/>
+      <path d="M790 230 910 275 975 290 1050 165 1058 103M815 135 920 158 1050 165M910 275 920 158M1055 320 1137 253 1050 165" stroke="#74BBEF" stroke-opacity=".23"/>
+    </g>
+    <g fill="#0090FF">
+      <circle cx="790" cy="230" r="9"/>
+      <circle cx="1050" cy="165" r="12"/>
+      <circle cx="875" cy="338" r="6"/>
+    </g>
+    <g fill="#8AE5DC">
+      <circle cx="815" cy="135" r="7"/>
+      <circle cx="910" cy="275" r="10"/>
+      <circle cx="1055" cy="320" r="7"/>
+    </g>
+    <g fill="#FFD18A">
+      <circle cx="920" cy="158" r="8"/>
+      <circle cx="975" cy="290" r="6"/>
+      <circle cx="1058" cy="103" r="7"/>
+      <circle cx="1137" cy="253" r="5"/>
+      <path d="m735 192 2-7 2 7 7 2-7 2-2 7-2-7-7-2zM1110 56l2-7 2 7 7 2-7 2-2 7-2-7-7-2z"/>
+    </g>
+    <g fill="#D5EBFF">
+      <circle cx="760" cy="65" r="2"/>
+      <circle cx="866" cy="71" r="2"/>
+      <circle cx="1006" cy="42" r="2"/>
+      <circle cx="1165" cy="175" r="2"/>
+      <circle cx="835" cy="294" r="2"/>
+      <circle cx="1100" cy="376" r="2"/>
+    </g>
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="64" y="102" fill="#8ED0FF" font-size="18" font-weight="600" letter-spacing="4">FILECOIN PROJECT</text>
+      <text x="60" y="201" fill="#FFFFFF" font-size="80" font-weight="700" letter-spacing="-3">Filecoin Alumni</text>
+      <rect x="64" y="234" width="48" height="4" rx="2" fill="#0090FF"/>
+      <text x="64" y="292" fill="#D5EBFF" font-size="29">You helped build this.</text>
+    </g>
+  </g>
+</svg>
