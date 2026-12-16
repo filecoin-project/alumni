@@ -12,6 +12,10 @@ Alumni keep **read access to this public repository as outside collaborators**, 
 
 ## FAQ
 
+### Who is added to the list?
+
+The alumni list is intended for everyone who was previously a member of the [filecoin-project organization](https://github.com/filecoin-project) or an outside collaborator on one of its repositories. The list may not be exhaustive. If we missed you, feel free to [open a pull request in github-mgmt](https://github.com/filecoin-project/github-mgmt/compare) to add yourself to the alumni repository's `collaborators:` → `pull:` list in [github/filecoin-project.yml](https://github.com/filecoin-project/github-mgmt/blob/master/github/filecoin-project.yml).
+
 ### Who is on the alumni list?
 
 The public source is [github/filecoin-project.yml in github-mgmt](https://github.com/filecoin-project/github-mgmt/blob/master/github/filecoin-project.yml). Search the file for `alumni:` under `repositories:`, then look for `collaborators:` and its `pull:` list. Those GitHub usernames are the alumni with read access here.
